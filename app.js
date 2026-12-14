@@ -229,6 +229,67 @@ const translations = {
     buyerName: "متجر تجريبي",
     subscription: "اشتراك",
     approve: "قبول",
+    signupBuyer: "إنشاء حساب مشتري",
+    signupSeller: "إنشاء حساب بائع",
+    chooseAccountType: "اختار نوع الحساب",
+    sellerBusinessName: "اسم المشروع",
+    businessWhatsapp: "رقم واتساب المشروع",
+    accountName: "اسمك الكامل",
+    showPassword: "إظهار كلمة المرور",
+    hidePassword: "إخفاء كلمة المرور",
+    contactUs: "تواصل معنا",
+    aboutUs: "من نحن",
+    policies: "السياسات والخصوصية",
+    contactPrompt: "يسعدنا تواصلك معنا عبر البريد الإلكتروني أو الهاتف.",
+    contactEmailValue: "lavkamarketplace@gmail.com",
+    aboutCopy: "لافكا سوق إلكتروني يربط الزبائن بالمشاريع الصغيرة التي تبيع منتجات روسية. كل مشروع يدير متجره وطلباته مباشرة، وطلبات المنتجات تُرسل لصاحب المشروع عبر واتساب.",
+    privacyCopy: "نموذج تجريبي فقط. لا تدخِل بيانات دفع حقيقية. الموقع لا ينفذ سحبًا ماليًا؛ بيانات الحساب والطلبات تحفظ محليًا لأغراض العرض. قبل الإطلاق سنضيف سياسة خصوصية وشروط استخدام نهائية ومراجعة قانونية.",
+    storyTitle: "قصة متجري",
+    storyPrompt: "شارك الزبائن قصة مشروعك وكيف بدأت.",
+    storySave: "حفظ القصة",
+    storySaved: "تم حفظ قصة متجرك.",
+    feedbackTitle: "رأيك يهمنا",
+    feedbackPrompt: "شاركنا رأيك أو أرسل شكوى، ويمكنك إرفاق صورة.",
+    feedbackType: "نوع الرسالة",
+    feedbackPositive: "ملاحظة أو اقتراح",
+    feedbackComplaint: "شكوى",
+    feedbackFullName: "الاسم الكامل",
+    feedbackContactPhone: "رقم التواصل",
+    feedbackRating: "قيّم تجربتك",
+    feedbackMessage: "التفاصيل",
+    feedbackPhoto: "صورة مرفقة (اختياري)",
+    feedbackSend: "إرسال للإدارة",
+    feedbackSent: "وصلت رسالتك للإدارة.",
+    feedbackError: "اكتب التفاصيل واختر نوع الرسالة.",
+    feedbackReply: "رد الإدارة",
+    replySave: "إرسال الرد",
+    replySaved: "تم إرسال الرد للمستخدم.",
+    myMessages: "رسائلي للإدارة",
+    feedbackAwaitingReview: "بانتظار مراجعة الإدارة",
+    feedbackResponseAvailable: "تمت مراجعة الرسالة",
+    noPublicFeedback: "لا توجد تقييمات منشورة حتى الآن.",
+    feedbackImageTooLarge: "حجم الصورة المرفقة يجب أن يكون أقل من 500 كيلوبايت.",
+    subscriptionTitle: "إدارة الاشتراك",
+    renewalAuto: "تجديد تلقائي شهري",
+    renewalExplanation: "هذا تفضيل تجريبي فقط؛ لا تتم أي محاولة دفع قبل ربط مزود دفع آمن.",
+    paymentMethodSaved: "وسيلة الدفع لدى مزود الدفع",
+    paymentProviderNotConnected: "التجديد والسحب الفعلي غير مفعّلين في النموذج. لن يتم خصم أي مبلغ.",
+    cancelSubscription: "إلغاء الاشتراك وطلب حذف بيانات المتجر",
+    cancelWarning: "يُرسل طلبك للإدارة للمراجعة؛ لن تُحذف بياناتك قبل موافقة الإدارة.",
+    cancelRequestSent: "تم إرسال طلب الإلغاء والحذف للإدارة.",
+    renewalSaved: "تم حفظ إعداد التجديد التجريبي.",
+    deletionRequests: "طلبات إلغاء/حذف المتاجر",
+    approveDeletion: "موافقة وحذف",
+    noRequests: "لا توجد طلبات بانتظار المراجعة.",
+    noSavedMethod: "لم يتم ربط وسيلة دفع آمنة بعد.",
+    darkTheme: "المظهر يتبع إعداد جهازك",
+    demoProfile: "هذا حساب عرض؛ الإعدادات محلية وغير مرتبطة بخصم حقيقي.",
+    saveSettings: "حفظ الإعدادات",
+    requestPending: "طلب الإلغاء بانتظار مراجعة الإدارة.",
+    active: "نشط",
+    cancelled: "ملغى",
+    showProof: "إثبات دفع",
+    submitProof: "إرسال صورة الإثبات للمراجعة",
     demoAction: "هاي الواجهة للمعاينة. بنربط الإجراء بالخادم عند بناء نظام الحسابات.",
   },
   en: {
@@ -461,6 +522,67 @@ const translations = {
     buyerName: "Demo shop",
     subscription: "Plan",
     approve: "Approve",
+    signupBuyer: "Create a buyer account",
+    signupSeller: "Create a seller account",
+    chooseAccountType: "Choose account type",
+    sellerBusinessName: "Business name",
+    businessWhatsapp: "Business WhatsApp",
+    accountName: "Full name",
+    showPassword: "Show password",
+    hidePassword: "Hide password",
+    contactUs: "Contact us",
+    aboutUs: "About us",
+    policies: "Policies & privacy",
+    contactPrompt: "We'd be glad to hear from you by email or phone.",
+    contactEmailValue: "lavkamarketplace@gmail.com",
+    aboutCopy: "Lavka is a marketplace connecting customers with small businesses selling Russian products. Each business manages its own shop and orders, which are sent directly to the seller via WhatsApp.",
+    privacyCopy: "Prototype only. Do not enter real payment details. No charges are made; account and order data are stored locally for the demo. Final privacy and terms policies require legal review before launch.",
+    storyTitle: "My shop story",
+    storyPrompt: "Tell customers how your business began.",
+    storySave: "Save story",
+    storySaved: "Shop story saved.",
+    feedbackTitle: "Your feedback matters",
+    feedbackPrompt: "Send feedback or a complaint. You may attach an image.",
+    feedbackType: "Message type",
+    feedbackPositive: "Feedback or suggestion",
+    feedbackComplaint: "Complaint",
+    feedbackFullName: "Full name",
+    feedbackContactPhone: "Contact phone",
+    feedbackRating: "Rate your experience",
+    feedbackMessage: "Details",
+    feedbackPhoto: "Attachment (optional)",
+    feedbackSend: "Send to admin",
+    feedbackSent: "Your message was sent to the admin.",
+    feedbackError: "Choose a message type and enter details.",
+    feedbackReply: "Admin reply",
+    replySave: "Send reply",
+    replySaved: "Reply saved for the user.",
+    myMessages: "My messages to admin",
+    feedbackAwaitingReview: "Awaiting admin review",
+    feedbackResponseAvailable: "Message reviewed",
+    noPublicFeedback: "No published ratings yet.",
+    feedbackImageTooLarge: "The attachment must be smaller than 500 KB.",
+    subscriptionTitle: "Manage subscription",
+    renewalAuto: "Monthly auto-renewal",
+    renewalExplanation: "This is a demo preference only; no payment is attempted until a secure payment provider is integrated.",
+    paymentMethodSaved: "Payment method held by payment provider",
+    paymentProviderNotConnected: "Real renewals and charges are not enabled in this prototype. No money will be charged.",
+    cancelSubscription: "Cancel subscription and request shop data deletion",
+    cancelWarning: "Your request goes to admin for review; data will not be deleted before approval.",
+    cancelRequestSent: "Cancellation and deletion request sent to admin.",
+    renewalSaved: "Demo renewal setting saved.",
+    deletionRequests: "Shop cancellation/deletion requests",
+    approveDeletion: "Approve & delete",
+    noRequests: "No requests are waiting for review.",
+    noSavedMethod: "No secure payment method is connected yet.",
+    darkTheme: "Theme follows your device setting",
+    demoProfile: "Demo account; settings are local and do not trigger real charges.",
+    saveSettings: "Save settings",
+    requestPending: "Your cancellation request is awaiting admin review.",
+    active: "Active",
+    cancelled: "Cancelled",
+    showProof: "Payment proof",
+    submitProof: "Submit proof image for review",
     demoAction: "This is a preview. This action will connect to the backend once accounts are built.",
   },
   ru: {
@@ -693,6 +815,67 @@ const translations = {
     buyerName: "Демо-магазин",
     subscription: "План",
     approve: "Одобрить",
+    signupBuyer: "Создать аккаунт покупателя",
+    signupSeller: "Создать аккаунт продавца",
+    chooseAccountType: "Выберите тип аккаунта",
+    sellerBusinessName: "Название проекта",
+    businessWhatsapp: "WhatsApp проекта",
+    accountName: "Полное имя",
+    showPassword: "Показать пароль",
+    hidePassword: "Скрыть пароль",
+    contactUs: "Связаться с нами",
+    aboutUs: "О нас",
+    policies: "Правила и конфиденциальность",
+    contactPrompt: "Свяжитесь с нами по электронной почте или телефону.",
+    contactEmailValue: "lavkamarketplace@gmail.com",
+    aboutCopy: "Lavka — площадка, объединяющая покупателей и малый бизнес с российскими товарами. Каждый проект управляет магазином и заказами, которые отправляются продавцу через WhatsApp.",
+    privacyCopy: "Демо-версия. Не вводите реальные платёжные данные. Списания не выполняются; данные хранятся локально. Перед запуском нужны окончательные правила и юридическая проверка.",
+    storyTitle: "История магазина",
+    storyPrompt: "Расскажите покупателям, как появился ваш проект.",
+    storySave: "Сохранить историю",
+    storySaved: "История магазина сохранена.",
+    feedbackTitle: "Ваше мнение важно",
+    feedbackPrompt: "Оставьте отзыв или жалобу. Можно прикрепить изображение.",
+    feedbackType: "Тип сообщения",
+    feedbackPositive: "Отзыв или предложение",
+    feedbackComplaint: "Жалоба",
+    feedbackFullName: "Полное имя",
+    feedbackContactPhone: "Контактный телефон",
+    feedbackRating: "Оцените свой опыт",
+    feedbackMessage: "Подробности",
+    feedbackPhoto: "Вложение (необязательно)",
+    feedbackSend: "Отправить администратору",
+    feedbackSent: "Сообщение отправлено администратору.",
+    feedbackError: "Выберите тип сообщения и введите подробности.",
+    feedbackReply: "Ответ администратора",
+    replySave: "Отправить ответ",
+    replySaved: "Ответ сохранён для пользователя.",
+    myMessages: "Мои сообщения администратору",
+    feedbackAwaitingReview: "Ожидает проверки администратора",
+    feedbackResponseAvailable: "Сообщение рассмотрено",
+    noPublicFeedback: "Пока нет опубликованных оценок.",
+    feedbackImageTooLarge: "Размер вложения должен быть меньше 500 КБ.",
+    subscriptionTitle: "Управление подпиской",
+    renewalAuto: "Автопродление каждый месяц",
+    renewalExplanation: "Это только демонстрационная настройка; списания не выполняются до подключения безопасного платёжного провайдера.",
+    paymentMethodSaved: "Способ оплаты у платёжного провайдера",
+    paymentProviderNotConnected: "Реальные списания не подключены. Деньги списываться не будут.",
+    cancelSubscription: "Отменить подписку и запросить удаление магазина",
+    cancelWarning: "Запрос отправится администратору; данные не удаляются до одобрения.",
+    cancelRequestSent: "Запрос отправлен администратору.",
+    renewalSaved: "Демо-настройка сохранена.",
+    deletionRequests: "Запросы на удаление магазинов",
+    approveDeletion: "Одобрить и удалить",
+    noRequests: "Нет запросов на рассмотрении.",
+    noSavedMethod: "Безопасный способ оплаты ещё не подключён.",
+    darkTheme: "Тема соответствует настройкам устройства",
+    demoProfile: "Демо-аккаунт; настройки локальные и списания не выполняются.",
+    saveSettings: "Сохранить настройки",
+    requestPending: "Запрос на отмену ожидает проверки администратора.",
+    active: "Активна",
+    cancelled: "Отменена",
+    showProof: "Подтверждение оплаты",
+    submitProof: "Отправить подтверждение на проверку",
     demoAction: "Это предварительный просмотр. Действие будет подключено к серверу после создания аккаунтов.",
   },
 };
@@ -1040,6 +1223,8 @@ const state = {
   governorate: localStorage.getItem("lavka-governorate") || "",
   area: localStorage.getItem("lavka-area") || "",
   menuOpen: false,
+  signupRole: "buyer",
+  pendingStoreDraft: null,
 };
 if (state.user) state.page = state.user.role === "buyer" ? "shop" : state.user.role;
 const demoAccounts = [
@@ -1061,6 +1246,21 @@ const categoryLabel = (category) => ({
 const countryName = (country) => country[state.language] || country.en;
 const currentCountry = () => arabCountries.find((country) => country.code === state.countryCode) || arabCountries[0];
 const countryGovernorates = () => Object.keys(currentCountry().governorates);
+const accountKey = (user = state.user) => normalizedText(user?.email || "demo");
+const subscriptionStorageKey = (user = state.user) => `lavka-subscription-${accountKey(user)}`;
+const getSubscription = (user = state.user) => {
+  const saved = JSON.parse(localStorage.getItem(subscriptionStorageKey(user)) || "null");
+  if (saved) return saved;
+  const application = readApplications().find((item) => normalizedText(item.email) === accountKey(user) && item.status === "approved");
+  return {
+    plan: application?.plan || "starter",
+    status: application || user?.email === "seller@lavka.demo" ? "active" : "pending",
+    autoRenew: true,
+    paymentProvider: "",
+    renewAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString(),
+  };
+};
+const getSellerStory = () => JSON.parse(localStorage.getItem(`lavka-story-${accountKey()}`) || '""');
 
 function header() {
   return `
@@ -1108,7 +1308,11 @@ function sideMenu() {
         <button data-page="shop">${state.language === "ar" ? "الصفحة الرئيسية" : state.language === "ru" ? "Главная" : "Home"}</button>
         ${categories.map(([id,label]) => `<button data-category="${id}">${t(label)}</button>`).join("")}
         ${state.user ? `<button data-page="${state.user.role === "buyer" ? "shop" : state.user.role}">${t("myAccount")}</button>` : `<button data-page="login">${t("loginButton")}</button>`}
-        <button data-page="register">${state.language === "ar" ? "إنشاء متجر" : state.language === "ru" ? "Создать магазин" : "Create a shop"}</button>
+        <button data-page="signup">${state.language === "ar" ? "إنشاء حساب" : state.language === "ru" ? "Создать аккаунт" : "Create an account"}</button>
+        <button data-page="contact">${t("contactUs")}</button>
+        <button data-page="about">${t("aboutUs")}</button>
+        <button data-page="policies">${t("policies")}</button>
+        <button data-page="feedback">${t("feedbackTitle")}</button>
       </nav>
     </aside>
   </div>`;
@@ -1173,7 +1377,7 @@ function shopPage() {
       ${feature("↗", "benefitSafe", "benefitSafeSub")}
     </section>
     <section class="seller-promo"><div><strong>${t("sellerJoin")}</strong><p>${t("sellerJoinText")}</p></div><button class="primary-button" data-page="register">${t("applyToSell")} ←</button></section>
-    <footer class="footer"><div class="footer-inner"><span>${t("footerText")}</span><span>${t("footerRights")}</span></div></footer>
+    <footer class="footer"><div class="footer-inner"><span>${t("footerText")}</span><nav class="footer-links"><button data-page="about">${t("aboutUs")}</button><button data-page="policies">${t("policies")}</button><button data-page="contact">${t("contactUs")}</button><button data-page="feedback">${t("feedbackTitle")}</button></nav><span>${t("footerRights")}</span></div></footer>
     ${mobileNavigation()}`;
 }
 
@@ -1197,7 +1401,7 @@ function storePage() {
     <button class="back-link" data-page="shop">← ${t("backToMarket")}</button>
     <div class="store-profile">
       <span class="store-profile-icon">${store.initial}</span>
-      <div><span class="eyebrow">${t("location")} · ${t("countryJordan")} · ${t(store.category)}</span><h1>${t(seller)}</h1><p>${t(store.story)}</p></div>
+      <div><span class="eyebrow">${t("location")} · ${t("countryJordan")} · ${t(store.category)}</span><h1>${t(seller)}</h1><p>${seller === "sellerAnna" && state.user?.role === "seller" && getSellerStory() ? escapeHtml(getSellerStory()) : t(store.story)}</p></div>
       <div class="store-meta"><strong>★ ${store.rating}</strong><span>${t("storeOpen")} · ${store.delivery} ${t("deliveryTime")}</span></div>
     </div>
   </section>
@@ -1226,7 +1430,7 @@ function loginPage() {
       <div class="login-heading"><span class="login-kicker">${t("loginButton")}</span><h2>${t("loginTitle")}</h2><p>${t("loginSubtitle")}</p></div>
       <form id="login-form" novalidate>
         <label>${t("email")}<input type="email" name="email" autocomplete="username" placeholder="buyer@lavka.demo" required /></label>
-        <label>${t("password")}<input type="password" name="password" autocomplete="current-password" placeholder="••••••••" required /></label>
+        <label>${t("password")}<span class="password-control"><input type="password" name="password" autocomplete="current-password" placeholder="••••••••" required /><button type="button" class="password-toggle" data-toggle-password aria-label="${t("showPassword")}">${t("showPassword")}</button></span></label>
         <p class="login-error" id="login-error" role="alert"></p>
         <button class="primary-button login-submit" type="submit">${t("loginSubmit")} <span aria-hidden="true">←</span></button>
       </form>
@@ -1254,20 +1458,75 @@ function signupPage() {
   const governors = countryGovernorates();
   return `<section class="registration-intro"><span class="eyebrow">${state.language === "ar" ? "حسابك على لافكا" : "Lavka account"}</span><h1>${state.language === "ar" ? "إنشاء حساب" : state.language === "ru" ? "Создать аккаунт" : "Create an account"}</h1><p>${state.language === "ar" ? "بياناتك تستخدم لتحديد نوع حسابك والدولة والمحافظة والمنطقة." : "Choose your role and location to personalize your marketplace experience."}</p></section>
     <form class="application-form signup-form" id="signup-form">
+      <div class="account-type-picker" role="radiogroup" aria-label="${t("chooseAccountType")}">
+        <label class="account-type-option ${state.signupRole === "buyer" ? "selected" : ""}"><input type="radio" name="role" value="buyer" ${state.signupRole === "buyer" ? "checked" : ""} /><span>🛍️</span><strong>${t("signupBuyer")}</strong></label>
+        <label class="account-type-option ${state.signupRole === "seller" ? "selected" : ""}"><input type="radio" name="role" value="seller" ${state.signupRole === "seller" ? "checked" : ""} /><span>🏪</span><strong>${t("signupSeller")}</strong></label>
+      </div>
       <div class="application-fields">
-        <label>${t("contactName")}<input name="name" required maxlength="90" /></label>
+        <label>${t("accountName")}<input name="name" required maxlength="90" /></label>
         <label>${t("contactEmail")}<input name="email" type="email" required /></label>
         <label>${state.language === "ar" ? "رقم الهاتف" : state.language === "ru" ? "Номер телефона" : "Phone number"}<div class="phone-field"><span>${dial}</span><input name="phone" type="tel" required placeholder="79XXXXXXX" /></div></label>
-        <label>${t("password")}<input name="password" type="password" minlength="8" required /></label>
+        <label>${t("password")}<span class="password-control"><input name="password" type="password" minlength="8" autocomplete="new-password" required /><button type="button" class="password-toggle" data-toggle-password aria-label="${t("showPassword")}">${t("showPassword")}</button></span></label>
+        <div class="seller-signup-fields ${state.signupRole === "seller" ? "" : "hidden"}" id="seller-signup-fields">
+          <label>${t("sellerBusinessName")}<input name="business" maxlength="90" ${state.signupRole === "seller" ? "required" : ""} /></label>
+          <label>${t("businessWhatsapp")}<input name="whatsapp" type="tel" placeholder="${dial} 7X XXX XXXX" ${state.signupRole === "seller" ? "required" : ""} /></label>
+          <label>${t("projectCategory")}<select name="sellerCategory"><option value="food">${t("catFood")}</option><option value="crafts">${t("catCrafts")}</option><option value="personal">${t("catPersonal")}</option><option value="home">${t("catHome")}</option></select></label>
+        </div>
         <label>${t("country")}<select name="country" id="signup-country">${arabCountries.map((item) => `<option value="${item.code}" ${item.code === state.countryCode ? "selected" : ""}>${countryName(item)} · ${item.currency}</option>`).join("")}</select></label>
         <label>${t("city")}<select name="governorate" id="signup-governorate">${governors.map((item) => `<option value="${item}" ${item === state.governorate ? "selected" : ""}>${item}</option>`).join("")}</select></label>
         <label>${state.language === "ar" ? "المنطقة" : "Area"}<select name="area" id="signup-area">${(country.governorates[state.governorate] || country.governorates[governors[0]] || []).map((item) => `<option value="${item}">${item}</option>`).join("")}</select></label>
-        <label>${state.language === "ar" ? "نوع الحساب" : "Account type"}<select name="role" required><option value="buyer">${t("demoBuyer")}</option><option value="seller">${t("demoSeller")}</option></select></label>
       </div>
       <p class="application-success" id="signup-error"></p>
       <button class="primary-button application-submit" type="submit">${state.language === "ar" ? "إنشاء الحساب" : "Create account"} ←</button>
     </form>
   ${mobileNavigation()}`;
+}
+
+function informationPage(page) {
+  const content = {
+    about: ["aboutUs", "aboutCopy"],
+    policies: ["policies", "privacyCopy"],
+  }[page];
+  if (!content) {
+    return `<section class="info-page"><span class="eyebrow">${t("contactUs")}</span><h1>${t("contactUs")}</h1><p>${t("contactPrompt")}</p><a class="contact-card" href="mailto:lavkamarketplace@gmail.com">✉ lavkamarketplace@gmail.com</a><a class="contact-card" href="tel:+962795126253">☎ +962 79 512 6253</a></section>${mobileNavigation()}`;
+  }
+  return `<section class="info-page"><span class="eyebrow">${t(content[0])}</span><h1>${t(content[0])}</h1><p>${t(content[1])}</p></section>${mobileNavigation()}`;
+}
+
+function feedbackPage() {
+  const canSend = state.user && ["buyer", "seller"].includes(state.user.role);
+  const myFeedback = canSend ? readFeedback().filter((item) => normalizedText(item.email) === accountKey()) : [];
+  const publicFeedback = readFeedback().filter((item) => item.status === "reviewed" && item.type === "feedback" && ratingStars(item.rating)).slice(0, 8);
+  return `<section class="info-page feedback-page"><span class="eyebrow">${t("feedbackTitle")}</span><h1>${t("feedbackTitle")}</h1><p>${t("feedbackPrompt")}</p>
+    ${canSend ? `<form class="feedback-form" id="feedback-form">
+      <label>${t("feedbackType")}<select name="type"><option value="feedback">${t("feedbackPositive")}</option><option value="complaint">${t("feedbackComplaint")}</option></select></label>
+      <label>${t("feedbackFullName")}<input name="fullName" autocomplete="name" value="${escapeHtml(state.user.name || "")}" maxlength="120" required /></label>
+      <label class="complaint-contact hidden">${t("feedbackContactPhone")}<input name="phone" type="tel" autocomplete="tel" value="${escapeHtml(state.user.phone || "")}" maxlength="30" /></label>
+      <fieldset class="rating-field" id="feedback-rating"><legend>${t("feedbackRating")}</legend><div class="rating-options">${[5, 4, 3, 2, 1].map((rating) => `<label aria-label="${rating}"><input type="radio" name="rating" value="${rating}" required /><span aria-hidden="true">★</span></label>`).join("")}</div></fieldset>
+      <label>${t("feedbackMessage")}<textarea name="message" rows="5" maxlength="1500" required></textarea></label>
+      <label>${t("feedbackPhoto")}<input name="image" type="file" accept="image/jpeg,image/png,image/webp" /></label>
+      <p class="application-success" id="feedback-error" role="status"></p><button class="primary-button" type="submit">${t("feedbackSend")}</button>
+    </form>` : `<button class="primary-button" data-page="login">${t("loginButton")}</button>`}
+    ${myFeedback.length ? `<section class="my-feedback"><h2>${t("myMessages")}</h2>${myFeedback.map((item) => `<article class="public-feedback-card"><header><strong>${t(item.type === "complaint" ? "feedbackComplaint" : "feedbackPositive")}</strong><span>${t(item.status === "reviewed" ? "feedbackResponseAvailable" : "feedbackAwaitingReview")}</span></header><p>${escapeHtml(item.message)}</p>${item.adminReply ? `<div class="admin-reply"><strong>${t("feedbackReply")}:</strong> ${escapeHtml(item.adminReply)}</div>` : ""}</article>`).join("")}</section>` : ""}
+    <section class="public-feedback"><h2>${t("feedbackTitle")}</h2>${publicFeedback.length ? `<div class="public-feedback-list">${publicFeedback.map((item) => `<article class="public-feedback-card"><header><strong>${escapeHtml(item.fullName || item.name)}</strong><span class="review-stars" aria-label="${Number(item.rating)} / 5">${ratingStars(item.rating)}</span></header><p>${escapeHtml(item.message)}</p>${item.adminReply ? `<div class="admin-reply"><strong>${t("feedbackReply")}:</strong> ${escapeHtml(item.adminReply)}</div>` : ""}</article>`).join("")}</div>` : `<p class="empty-state">${t("noPublicFeedback")}</p>`}</section>
+  </section>${mobileNavigation()}`;
+}
+
+function sellerSubscriptionPanel() {
+  const subscription = getSubscription();
+  const requests = readCancellationRequests();
+  const request = requests.find((entry) => normalizedText(entry.email) === accountKey() && entry.status === "pending");
+  const statusLabel = subscription.status === "active" ? t("active") : subscription.status === "pending" ? t("pending") : t("cancelled");
+  return `<section class="panel subscription-panel" id="seller-subscription">
+    <div class="panel-header"><div><h2>${t("subscriptionTitle")}</h2><span>${t("demoProfile")}</span></div><span class="status ${subscription.status === "active" ? "green" : ""}">${statusLabel}</span></div>
+    <p class="subscription-summary">${t(`plan${subscription.plan.charAt(0).toUpperCase() + subscription.plan.slice(1)}`)} · ${new Date(subscription.renewAt).toLocaleDateString(state.language)}</p>
+    <form id="subscription-form" class="subscription-settings">
+      <label class="renewal-toggle"><input type="checkbox" name="autoRenew" ${subscription.autoRenew ? "checked" : ""} /> <span><strong>${t("renewalAuto")}</strong><small>${t("renewalExplanation")}</small></span></label>
+      <p class="payment-safety-note">${t("paymentProviderNotConnected")} ${subscription.paymentProvider ? `${t("paymentMethodSaved")}: ${escapeHtml(subscription.paymentProvider)}` : t("noSavedMethod")}</p>
+      <button class="secondary-button" type="submit">${t("saveSettings")}</button>
+    </form>
+    ${request ? `<p class="request-status">${t("requestPending")}</p>` : `<div class="cancellation-request"><p>${t("cancelWarning")}</p><button class="text-button" type="button" data-action="request-cancellation">${t("cancelSubscription")}</button></div>`}
+  </section>`;
 }
 
 function paymentPage() {
@@ -1288,14 +1547,10 @@ function paymentPage() {
         <label><input type="radio" name="paymentMethod" value="apple" /><span>●<strong>Apple Pay</strong></span></label>
         <label><input type="radio" name="paymentMethod" value="cliq" /><span>ع<strong>CliQ</strong></span></label>
       </div>
-      <div id="card-fields" class="payment-fields">
-        <label>${state.language === "ar" ? "اسم حامل البطاقة" : "Cardholder name"}<input name="cardName" autocomplete="cc-name" /></label>
-        <label>${state.language === "ar" ? "رقم البطاقة" : "Card number"}<input name="cardNumber" inputmode="numeric" autocomplete="cc-number" maxlength="19" placeholder="XXXX XXXX XXXX XXXX" /></label>
-        <div class="payment-row"><label>${state.language === "ar" ? "انتهاء الصلاحية" : "Expiry"}<input name="expiry" placeholder="MM/YY" maxlength="5" /></label><label>CVV<input name="cvv" inputmode="numeric" maxlength="4" autocomplete="cc-csc" /></label></div>
-      </div>
+      <p class="payment-safety-note">${t("paymentProviderNotConnected")} ${t("noSavedMethod")}</p>
       <label>${state.language === "ar" ? "صورة تأكيد الدفع" : "Payment confirmation image"}<input name="proof" type="file" accept="image/jpeg,image/png,image/webp" required /></label>
       <p class="application-success" id="payment-error"></p>
-      <button class="primary-button application-submit" type="submit">${state.language === "ar" ? "تم الدفع وإرسال الطلب للإدارة" : "Payment sent for review"} ←</button>
+      <button class="primary-button application-submit" type="submit">${t("submitProof")} ←</button>
     </form>
   </section>${mobileNavigation()}`;
 }
@@ -1316,20 +1571,21 @@ function subscriptionPlans(selected = "professional", selectable = false) {
 
 function registrationPage() {
   const country = currentCountry();
+  const sellerAccount = state.user?.role === "seller" ? state.user : {};
   return `<section class="registration-intro"><span class="eyebrow">${t("sellerJoin")}</span><h1>${t("applicationTitle")}</h1><p>${t("applicationSubtitle")}</p><div class="eligibility-note">✦ ${t("eligibility")}</div><p class="subscription-note">${t("noCommission")}</p></section>
   <form class="application-form" id="seller-application-form">
     <div class="application-fields">
-      <label>${t("businessName")}<input name="business" required maxlength="90" /></label>
-      <label>${t("contactName")}<input name="owner" required maxlength="90" /></label>
-      <label>${t("contactEmail")}<input type="email" name="email" required /></label>
-      <label>${t("whatsappNumber")}<input type="tel" name="whatsapp" required placeholder="+962 7X XXX XXXX" /></label>
+      <label>${t("businessName")}<input name="business" required maxlength="90" value="${escapeHtml(sellerAccount.business || "")}" /></label>
+      <label>${t("contactName")}<input name="owner" required maxlength="90" value="${escapeHtml(sellerAccount.name || "")}" /></label>
+      <label>${t("contactEmail")}<input type="email" name="email" required value="${escapeHtml(sellerAccount.email || "")}" /></label>
+      <label>${t("whatsappNumber")}<input type="tel" name="whatsapp" required placeholder="+962 7X XXX XXXX" value="${escapeHtml(sellerAccount.whatsapp || "")}" /></label>
       <label>${t("country")}<select name="country" id="register-country" required>${arabCountries.map((item) => `<option value="${item.code}" ${item.code === state.countryCode ? "selected" : ""}>${countryName(item)} · ${item.currency}</option>`).join("")}</select></label>
       <label>${t("city")}<select name="governorate" id="register-governorate" required>${countryGovernorates().map((item) => `<option value="${item}" ${item === state.governorate ? "selected" : ""}>${item}</option>`).join("")}</select></label>
       <label>${state.language === "ar" ? "المنطقة" : "Area"}<select name="area" id="register-area" required>${(country.governorates[state.governorate] || country.governorates[countryGovernorates()[0]] || []).map((item) => `<option value="${item}">${item}</option>`).join("")}</select></label>
       <label>${t("currency")}<input name="currency" value="${country.currency}" readonly /></label>
       <label>${state.language === "ar" ? "صورة أو شعار المتجر" : "Store logo"}<input name="storeImage" type="file" accept="image/jpeg,image/png,image/webp" required /></label>
       <label>${t("projectCategory")}<select name="category" required>
-        <option value="food">${t("catFood")}</option><option value="crafts">${t("catCrafts")}</option>
+        <option value="food" ${sellerAccount.sellerCategory === "food" ? "selected" : ""}>${t("catFood")}</option><option value="crafts" ${sellerAccount.sellerCategory === "crafts" ? "selected" : ""}>${t("catCrafts")}</option>
         <option value="personal">${t("catPersonal")}</option><option value="home">${t("catHome")}</option>
       </select></label>
       <label class="application-about">${t("projectAbout")}<textarea name="about" rows="4" required maxlength="500"></textarea></label>
@@ -1392,6 +1648,11 @@ function sellerPage() {
         </div>
       </section>
     </div>
+    <section class="panel story-panel">
+      <div class="panel-header"><div><h2>${t("storyTitle")}</h2><span>${t("storyPrompt")}</span></div></div>
+      <form id="seller-story-form" class="seller-story-form"><textarea name="story" rows="4" maxlength="600" required>${escapeHtml(getSellerStory())}</textarea><button class="primary-button" type="submit">${t("storySave")}</button></form>
+    </section>
+    ${sellerSubscriptionPanel()}
     ${sellerProductManager(myProducts)}
     <section class="plans-board">
       <div class="section-heading"><div><h2>${t("choosePlan")}</h2><p>${t("priceProposal")} ${t("noCommission")}</p></div></div>
@@ -1427,7 +1688,10 @@ function sellerProductManager(myProducts) {
 function adminPage() {
   const applications = readApplications();
   const pendingProducts = readPendingProducts();
-  const pendingCount = applications.filter((application) => application.status === "pending").length + 3;
+  const deletionRequests = readCancellationRequests().filter((request) => request.status === "pending");
+  const feedback = readFeedback();
+  const pendingFeedback = feedback.filter((item) => item.status === "pending");
+  const pendingCount = applications.filter((application) => application.status === "pending").length + 3 + deletionRequests.length + pendingFeedback.length;
   return `
     <div class="dashboard-intro"><div><h1>${t("adminWelcome")}</h1><p>${t("adminSubtitle")}</p></div><span class="dashboard-date">◷ ${t("today")}</span></div>
     <section class="stats-grid">
@@ -1465,11 +1729,21 @@ function adminPage() {
       <div><strong>${escapeHtml(product.title[state.language])}</strong><span>${money(product.price)} · ${t(categoryLabel(product.category))}</span></div>
       <button class="text-button" data-review-product="${escapeHtml(product.id)}">${t("approve")}</button>
     </article>`).join("")}</div></section>` : ""}
+    ${deletionRequests.length ? `<section class="panel moderation-panel"><div class="panel-header"><h2>${t("deletionRequests")}</h2><span>${deletionRequests.length}</span></div><div class="moderation-grid">${deletionRequests.map((request) => `<article class="moderation-card"><div><strong>${escapeHtml(request.email)}</strong><span>${escapeHtml(request.business || "")} · ${escapeHtml(request.submittedAt.slice(0, 10))}</span></div><button class="text-button" data-approve-cancellation="${escapeHtml(request.id)}">${t("approveDeletion")}</button></article>`).join("")}</div></section>` : ""}
+    <section class="panel moderation-panel feedback-moderation"><div class="panel-header"><h2>${t("feedbackTitle")}</h2><span>${pendingFeedback.length}</span></div>${pendingFeedback.length ? `<div class="moderation-grid">${pendingFeedback.map((item) => `<article class="moderation-card feedback-admin-card">${item.image ? `<button class="text-button" data-feedback-image="${escapeHtml(item.image)}">${t("showProof")}</button>` : ""}<div><strong>${escapeHtml(item.type === "complaint" ? t("feedbackComplaint") : t("feedbackPositive"))} · ${escapeHtml(item.fullName || item.name)}</strong>${item.type === "complaint" ? `<span>${t("feedbackContactPhone")}: ${escapeHtml(item.phone || "")}</span>` : item.rating ? `<span class="review-stars">${ratingStars(item.rating)}</span>` : ""}<span>${escapeHtml(item.message)}</span></div><form class="feedback-reply-form" data-feedback-id="${escapeHtml(item.id)}"><label>${t("feedbackReply")}<textarea name="reply" rows="3" maxlength="1200" required>${escapeHtml(item.adminReply || "")}</textarea></label><button class="primary-button" type="submit">${t("replySave")}</button></form><button class="text-button" data-review-feedback="${escapeHtml(item.id)}">${t("approve")}</button></article>`).join("")}</div>` : `<p class="empty-state">${t("noRequests")}</p>`}</section>
     <footer class="footer"><div class="footer-inner"><span>${t("footerText")}</span><span>${t("footerRights")}</span></div></footer>`;
 }
 
 function readApplications() {
   return JSON.parse(localStorage.getItem("lavka-applications") || "[]");
+}
+
+function readCancellationRequests() {
+  return JSON.parse(localStorage.getItem("lavka-cancellation-requests") || "[]");
+}
+
+function readFeedback() {
+  return JSON.parse(localStorage.getItem("lavka-feedback") || "[]");
 }
 
 function registeredApplicationRow(application) {
@@ -1540,6 +1814,13 @@ function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 }
 
+function ratingStars(value) {
+  const rating = Number(value);
+  return Number.isInteger(rating) && rating >= 1 && rating <= 5
+    ? `${"★".repeat(rating)}${"☆".repeat(5 - rating)}`
+    : "";
+}
+
 function readAccounts() {
   return JSON.parse(localStorage.getItem("lavka-accounts") || "[]");
 }
@@ -1568,6 +1849,10 @@ function render() {
     ? loginPage()
     : state.page === "signup"
       ? signupPage()
+    : ["contact", "about", "policies"].includes(state.page)
+      ? informationPage(state.page)
+    : state.page === "feedback"
+      ? feedbackPage()
     : state.page === "payment"
       ? paymentPage()
     : state.page === "register"
@@ -1624,6 +1909,7 @@ function attachListeners() {
   document.querySelectorAll("[data-page]").forEach((button) => button.addEventListener("click", (event) => {
     event.preventDefault();
     const targetPage = button.dataset.page;
+    state.menuOpen = false;
     if (targetPage === "seller" || targetPage === "admin") {
       state.page = state.user?.role === targetPage ? targetPage : "login";
     } else {
@@ -1658,7 +1944,7 @@ function attachListeners() {
       document.getElementById("login-error").classList.add("visible");
       return;
     }
-    state.user = { email: account.email, role: account.role, name: account.name };
+    state.user = { email: account.email, role: account.role, name: account.name, phone: account.phone, countryCode: account.countryCode, business: account.business, whatsapp: account.whatsapp };
     sessionStorage.setItem("lavka-user", JSON.stringify(state.user));
     state.page = account.role === "buyer" ? "shop" : account.role;
     render();
@@ -1679,20 +1965,24 @@ function attachListeners() {
       error.classList.add("visible");
       return;
     }
+    const role = String(formData.get("role"));
     const account = {
       name: String(formData.get("name")).trim(),
       email,
       phone,
       password: String(formData.get("password")),
-      role: String(formData.get("role")),
+      role,
+      business: role === "seller" ? String(formData.get("business")).trim() : "",
+      whatsapp: role === "seller" ? normalizePhone(formData.get("whatsapp"), country.dial) : "",
+      sellerCategory: role === "seller" ? String(formData.get("sellerCategory")) : "",
       countryCode: country.code,
       governorate: String(formData.get("governorate")),
       area: String(formData.get("area")),
     };
     accounts.push(account);
     if (!saveLocalData("lavka-accounts", accounts)) return;
-    state.user = account;
-    sessionStorage.setItem("lavka-user", JSON.stringify(account));
+    state.user = { email: account.email, role: account.role, name: account.name, phone: account.phone, countryCode: account.countryCode, business: account.business, whatsapp: account.whatsapp };
+    sessionStorage.setItem("lavka-user", JSON.stringify(state.user));
     state.countryCode = account.countryCode;
     state.governorate = account.governorate;
     state.area = account.area;
@@ -1701,6 +1991,125 @@ function attachListeners() {
     localStorage.setItem("lavka-area", state.area);
     state.page = account.role === "seller" ? "register" : "shop";
     render();
+  }));
+  document.querySelectorAll("#signup-form input[name='role']").forEach((input) => input.addEventListener("change", () => {
+    state.signupRole = input.value;
+    const fields = document.getElementById("seller-signup-fields");
+    fields.classList.toggle("hidden", state.signupRole !== "seller");
+    fields.querySelectorAll("input").forEach((field) => {
+      field.required = state.signupRole === "seller";
+    });
+    document.querySelectorAll(".account-type-option").forEach((option) => option.classList.toggle("selected", option.contains(input)));
+  }));
+  document.querySelectorAll("[data-toggle-password]").forEach((button) => button.addEventListener("click", () => {
+    const input = button.closest(".password-control").querySelector("input");
+    const visible = input.type === "password";
+    input.type = visible ? "text" : "password";
+    button.textContent = visible ? t("hidePassword") : t("showPassword");
+    button.setAttribute("aria-label", visible ? t("hidePassword") : t("showPassword"));
+  }));
+  document.querySelectorAll("#seller-story-form").forEach((form) => form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!saveLocalData(`lavka-story-${accountKey()}`, String(new FormData(form).get("story")).trim())) return;
+    showToast(t("storySaved"));
+  }));
+  document.querySelectorAll("#subscription-form").forEach((form) => form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const subscription = getSubscription();
+    subscription.autoRenew = form.elements.autoRenew.checked;
+    if (!saveLocalData(subscriptionStorageKey(), subscription)) return;
+    showToast(t("renewalSaved"));
+  }));
+  document.querySelectorAll("[data-action='request-cancellation']").forEach((button) => button.addEventListener("click", () => {
+    if (!window.confirm(t("cancelWarning"))) return;
+    const requests = readCancellationRequests();
+    if (requests.some((request) => normalizedText(request.email) === accountKey() && request.status === "pending")) return;
+    const subscription = getSubscription();
+    subscription.autoRenew = false;
+    const request = {
+      id: `cancellation-${Date.now()}`,
+      email: state.user.email,
+      business: state.user.business || "",
+      status: "pending",
+      submittedAt: new Date().toISOString(),
+    };
+    if (!saveLocalData("lavka-cancellation-requests", [request, ...requests])) return;
+    if (!saveLocalData(subscriptionStorageKey(), subscription)) return;
+    render();
+    showToast(t("cancelRequestSent"));
+  }));
+  document.querySelectorAll("#feedback-form [name='type']").forEach((select) => select.addEventListener("change", () => {
+    const complaint = select.value === "complaint";
+    const phoneField = document.querySelector("#feedback-form .complaint-contact");
+    phoneField.classList.toggle("hidden", !complaint);
+    phoneField.querySelector("input").required = complaint;
+    document.querySelectorAll("#feedback-rating input[name='rating']").forEach((input) => { input.required = !complaint; });
+    document.getElementById("feedback-rating").classList.toggle("hidden", complaint);
+  }));
+  document.querySelectorAll("#feedback-rating input[name='rating']").forEach((input) => input.addEventListener("change", () => {
+    const selectedRating = Number(input.value);
+    document.querySelectorAll("#feedback-rating label").forEach((label) => {
+      label.classList.toggle("selected", Number(label.querySelector("input").value) <= selectedRating);
+    });
+  }));
+  document.querySelectorAll("#feedback-form").forEach((form) => form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const formData = new FormData(form);
+    const image = formData.get("image");
+    const type = String(formData.get("type"));
+    const fullName = String(formData.get("fullName")).trim();
+    const message = String(formData.get("message")).trim();
+    if (!fullName || !message || (type === "complaint" && !String(formData.get("phone")).trim())) {
+      const error = document.getElementById("feedback-error");
+      error.textContent = t("feedbackError");
+      error.classList.add("visible");
+      return;
+    }
+    const saveFeedback = (imageData = "") => {
+      const feedback = readFeedback();
+      const country = arabCountries.find((item) => item.code === state.user.countryCode) || currentCountry();
+      feedback.unshift({
+        id: `feedback-${Date.now()}`,
+        name: fullName,
+        fullName,
+        email: state.user.email,
+        phone: type === "complaint" ? normalizePhone(formData.get("phone"), country.dial) : "",
+        type,
+        rating: type === "feedback" ? Number(formData.get("rating")) : null,
+        message,
+        image: imageData,
+        status: "pending",
+        submittedAt: new Date().toISOString(),
+      });
+      if (!saveLocalData("lavka-feedback", feedback)) return;
+      render();
+      showToast(t("feedbackSent"));
+    };
+    if (!(image instanceof File) || !image.size) {
+      saveFeedback();
+    } else if (image.size > 500 * 1024) {
+      const error = document.getElementById("feedback-error");
+      error.textContent = t("feedbackImageTooLarge");
+      error.classList.add("visible");
+    } else {
+      const reader = new FileReader();
+      reader.onerror = () => {
+        const error = document.getElementById("feedback-error");
+        error.textContent = t("imageReadError");
+        error.classList.add("visible");
+      };
+      reader.onload = () => {
+        if (typeof reader.result !== "string") {
+          const error = document.getElementById("feedback-error");
+          error.textContent = t("imageReadError");
+          error.classList.add("visible");
+          return;
+        }
+        saveFeedback(reader.result);
+      };
+      reader.readAsDataURL(image);
+    }
   }));
   document.querySelectorAll("#seller-application-form").forEach((form) => form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -1821,9 +2230,13 @@ function attachListeners() {
       return;
     }
     const reader = new FileReader();
+    reader.onerror = () => showToast(state.language === "ar" ? "تعذّر قراءة صورة الإثبات." : "Could not read the proof image.");
     reader.onload = () => {
       const draft = state.pendingStoreDraft;
-      if (!draft || typeof reader.result !== "string") return;
+      if (!draft || typeof reader.result !== "string") {
+        showToast(state.language === "ar" ? "تعذّر قراءة صورة الإثبات." : "Could not read the proof image.");
+        return;
+      }
       const applications = readApplications();
       applications.unshift({
         ...draft,
@@ -1850,8 +2263,68 @@ function attachListeners() {
     if (!application) return;
     application.status = "approved";
     if (!saveLocalData("lavka-applications", applications)) return;
+    if (application.email) {
+      const subscription = {
+        plan: application.plan || "starter",
+        status: "active",
+        autoRenew: true,
+        paymentProvider: "",
+        renewAt: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString(),
+      };
+      if (!saveLocalData(`lavka-subscription-${normalizedText(application.email)}`, subscription)) return;
+    }
     render();
     showToast(t("confirmed"));
+  }));
+  document.querySelectorAll("[data-approve-cancellation]").forEach((button) => button.addEventListener("click", () => {
+    const requests = readCancellationRequests();
+    const request = requests.find((entry) => entry.id === button.dataset.approveCancellation && entry.status === "pending");
+    if (!request) return;
+    request.status = "approved";
+    request.approvedAt = new Date().toISOString();
+    const email = normalizedText(request.email);
+    request.email = "";
+    request.business = "";
+    const accounts = readAccounts().filter((account) => normalizedText(account.email) !== email);
+    const applications = readApplications().filter((application) => normalizedText(application.email) !== email);
+    const subscription = getSubscription({ email });
+    subscription.status = "cancelled";
+    subscription.autoRenew = false;
+    if (!saveLocalData("lavka-cancellation-requests", requests)
+      || !saveLocalData("lavka-accounts", accounts)
+      || !saveLocalData("lavka-applications", applications)
+      || !saveLocalData(`lavka-subscription-${email}`, subscription)) return;
+    localStorage.removeItem(`lavka-story-${email}`);
+    render();
+    showToast(t("cancelled"));
+  }));
+  document.querySelectorAll(".feedback-reply-form").forEach((form) => form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const feedback = readFeedback();
+    const item = feedback.find((entry) => entry.id === form.dataset.feedbackId && entry.status === "pending");
+    if (!item) return;
+    item.adminReply = String(new FormData(form).get("reply")).trim();
+    item.status = "reviewed";
+    item.repliedAt = new Date().toISOString();
+    if (!saveLocalData("lavka-feedback", feedback)) return;
+    render();
+    showToast(t("replySaved"));
+  }));
+  document.querySelectorAll("[data-review-feedback]").forEach((button) => button.addEventListener("click", () => {
+    const feedback = readFeedback();
+    const item = feedback.find((entry) => entry.id === button.dataset.reviewFeedback && entry.status === "pending");
+    if (!item) return;
+    item.status = "reviewed";
+    item.reviewedAt = new Date().toISOString();
+    if (!saveLocalData("lavka-feedback", feedback)) return;
+    render();
+  }));
+  document.querySelectorAll("[data-feedback-image]").forEach((button) => button.addEventListener("click", () => {
+    const previewWindow = window.open("", "_blank", "noopener,noreferrer");
+    if (!previewWindow) return;
+    previewWindow.document.write(`<img src="${button.dataset.feedbackImage}" style="max-width:100%;height:auto" alt="${t("feedbackPhoto")}" />`);
+    previewWindow.document.close();
   }));
   document.querySelectorAll("[data-payment-proof]").forEach((button) => button.addEventListener("click", () => {
     const proof = button.dataset.paymentProof;
@@ -1916,6 +2389,7 @@ function attachListeners() {
   }));
   document.querySelectorAll("#signup-country").forEach((select) => select.addEventListener("change", () => {
     const country = arabCountries.find((item) => item.code === select.value) || arabCountries[0];
+    document.querySelector("#signup-form .phone-field span").textContent = country.dial;
     const governorate = document.getElementById("signup-governorate");
     const area = document.getElementById("signup-area");
     governorate.innerHTML = Object.keys(country.governorates).map((item) => `<option value="${item}">${item}</option>`).join("");

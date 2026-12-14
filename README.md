@@ -27,10 +27,13 @@ Then visit `http://localhost:8000`.
 - Seller product additions and changes remain in an admin moderation queue until approved.
 - Demo sign-in routes buyer, seller, and admin accounts to their corresponding views.
 - Seller and admin dashboard previews, with a mobile bottom navigation.
+- Sign-up offers distinct buyer and seller account types, seller shop-story editing, and password visibility controls.
+- Seller subscription preferences and shop deletion requests can be reviewed in the admin demo. Feedback includes a 1–5 star rating and the reviewer's full name; complaints require a contact phone, and admins can reply. Reviewed ratings appear on the feedback page.
+- Contact, About, and Policies pages; the interface follows the device's light/dark color preference.
 
 ## Before launch
 
-This is a front-end prototype. Sign-in is simulated in the browser and is not secure authentication; applications, seller products, and product photos are stored only in local browser storage. Real multi-user accounts, authorization, shared product/order data, subscription billing, and admin actions need a backend. Use only these demo accounts (password for each: `lavka2026`):
+This is a front-end prototype. Sign-in and role checks are simulated in the browser and are not secure authentication; accounts, applications, seller stories, feedback, and photos are stored only in local browser storage. Real multi-user accounts, authorization, shared product/order data, subscription billing, and admin actions need a backend. Auto-renewal is only a saved demo preference: no payment credentials are collected and no money is charged. Connect a PCI-compliant payment provider and server-side billing flow before offering real subscriptions. Use only these demo accounts (password for each: `lavka2026`):
 
 - `buyer@lavka.demo`
 - `seller@lavka.demo`

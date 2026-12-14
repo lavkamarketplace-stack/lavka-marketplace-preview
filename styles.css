@@ -621,3 +621,114 @@ h1, h2, h3, p { margin-top: 0; }
   .mobile-navigation i { position: absolute; top: -2px; inset-inline-start: 20px; width: 15px; height: 15px; display: grid; place-items: center; border-radius: 50%; color: white; background: var(--red); font-size: 8px; font-style: normal; }
   .login-layout ~ .mobile-navigation { display: flex; }
 }
+
+.password-control { display: flex; align-items: center; gap: 7px; }
+.password-control input { min-width: 0; flex: 1; }
+#login-form .password-control input, .application-fields .password-control input { width: auto; }
+.password-toggle { border: 0; border-radius: 8px; padding: 8px; background: #f3ead6; color: var(--red); font-size: 9px; font-weight: 700; white-space: nowrap; }
+.account-type-picker { max-width: 650px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 0 auto 20px; }
+.account-type-option { min-height: 84px; display: flex; align-items: center; gap: 12px; padding: 16px; border: 1px solid var(--line); border-radius: 13px; background: var(--surface); cursor: pointer; }
+.account-type-option.selected { border: 2px solid var(--red); background: #fff9eb; }
+.account-type-option input { accent-color: var(--red); }
+.account-type-option > span { font-size: 22px; }
+.account-type-option strong { font-size: 12px; }
+.seller-signup-fields { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
+.seller-signup-fields label { display: grid; gap: 7px; font-size: 11px; font-weight: 700; }
+.seller-signup-fields input, .seller-signup-fields select { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: var(--surface); font-size: 11px; }
+.info-page { max-width: 760px; min-height: 390px; margin: 44px auto; padding: 38px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); }
+.info-page h1 { margin: 12px 0; font-size: 28px; }
+.info-page > p { color: var(--muted); font-size: 13px; line-height: 1.9; white-space: pre-line; }
+.contact-card { display: flex; margin: 12px 0; padding: 15px 17px; border: 1px solid var(--line); border-radius: 11px; background: var(--paper); color: var(--red); font-size: 13px; font-weight: 700; }
+.feedback-form { display: grid; gap: 15px; margin-top: 24px; }
+.feedback-form label { display: grid; gap: 7px; font-size: 11px; font-weight: 700; }
+.feedback-form input, .feedback-form select, .feedback-form textarea, .seller-story-form textarea { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: var(--surface); font: inherit; font-size: 11px; }
+.feedback-form textarea, .seller-story-form textarea { resize: vertical; }
+.feedback-form .primary-button { justify-self: start; }
+.rating-field { margin: 0; padding: 11px 13px 13px; border: 1px solid var(--line); border-radius: 9px; }
+.rating-field legend { padding: 0 5px; font-size: 11px; font-weight: 700; }
+.rating-options { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 5px; direction: ltr; }
+.rating-options label { display: block; cursor: pointer; }
+.rating-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.rating-options span, .review-stars { color: #b8a47a; font-size: 24px; letter-spacing: 2px; }
+.rating-options label.selected span { color: #d29d36; }
+.rating-options input:focus-visible + span { outline: 2px solid #e8a675; outline-offset: 3px; }
+.public-feedback, .my-feedback { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); }
+.public-feedback h2, .my-feedback h2 { font-size: 17px; }
+.public-feedback-list { display: grid; gap: 10px; }
+.public-feedback-card { padding: 14px; border: 1px solid var(--line); border-radius: 11px; background: var(--paper); }
+.public-feedback-card header { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.public-feedback-card header strong { font-size: 11px; }
+.public-feedback-card header span:not(.review-stars) { color: var(--muted); font-size: 9px; }
+.public-feedback-card p { margin: 10px 0 0; color: var(--muted); font-size: 11px; line-height: 1.8; white-space: pre-line; }
+.public-feedback-card .review-stars { font-size: 16px; }
+.admin-reply { margin-top: 10px; padding: 10px; border-inline-start: 3px solid var(--red); background: var(--surface); color: var(--muted); font-size: 10px; line-height: 1.8; white-space: pre-line; }
+.admin-reply strong { color: var(--ink); }
+.feedback-admin-card { grid-template-columns: minmax(0,1fr); align-items: stretch; }
+.feedback-moderation .moderation-grid { grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); }
+.feedback-admin-card .review-stars { font-size: 15px; }
+.feedback-reply-form { display: grid; gap: 8px; }
+.feedback-reply-form label { display: grid; gap: 6px; font-size: 10px; font-weight: 700; }
+.feedback-reply-form textarea { width: 100%; padding: 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; font-size: 10px; resize: vertical; }
+.feedback-reply-form .primary-button { justify-self: start; padding: 9px 13px; font-size: 10px; }
+.story-panel, .subscription-panel { margin: 20px 0; }
+.seller-story-form, .subscription-settings { display: grid; gap: 13px; padding: 18px; }
+.seller-story-form .primary-button, .subscription-settings .secondary-button { justify-self: start; }
+.subscription-summary, .request-status { margin: 14px 18px; color: var(--red); font-size: 12px; font-weight: 700; }
+.renewal-toggle { display: flex; align-items: flex-start; gap: 11px; }
+.renewal-toggle input { margin-top: 3px; accent-color: var(--red); }
+.renewal-toggle span { display: grid; gap: 5px; }
+.renewal-toggle strong { font-size: 11px; }
+.renewal-toggle small, .cancellation-request p, .payment-safety-note { color: var(--muted); font-size: 10px; line-height: 1.8; }
+.payment-safety-note { margin: 0; padding: 10px 12px; border-radius: 9px; background: var(--paper); }
+.cancellation-request { padding: 0 18px 17px; }
+.cancellation-request p { margin: 0 0 5px; }
+.request-status { color: #825d25; }
+
+@media (max-width: 650px) {
+  .info-page { min-height: 0; margin: 20px auto; padding: 22px 18px; }
+  .info-page h1 { font-size: 23px; }
+  .account-type-picker, .seller-signup-fields { grid-template-columns: 1fr; }
+  .seller-signup-fields { grid-column: auto; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #f0eee8;
+    --muted: #b6b0a4;
+    --paper: #17191f;
+    --surface: #22252d;
+    --line: #3b3d43;
+    --green-pale: #34343b;
+    --orange-pale: #42382b;
+    --shadow: 0 16px 40px rgb(0 0 0 / 28%);
+  }
+  body { background: var(--paper); color: var(--ink); }
+  .topbar { background: rgb(23 25 31 / 94%); }
+  .nav-link.active, .dashboard-date, .stat-card, .panel, .product-card, .feature-strip,
+  .demo-account, .application-form, .payment-layout, .info-page, .account-type-option,
+  .plan-card, .owner-product, .cart-drawer, .side-drawer, .mobile-navigation {
+    background-color: var(--surface);
+    color: var(--ink);
+  }
+  .login-layout, .demo-account { background-color: var(--surface); }
+  .application-fields input:not([type="checkbox"]), .application-fields select, .application-fields textarea,
+  .feedback-form input, .feedback-form select, .feedback-form textarea, .seller-story-form textarea,
+  .seller-signup-fields input, .seller-signup-fields select, .seller-product-form input, .seller-product-form select,
+  .payment-fields input, .payment-form > label input, .checkout-details input, .checkout-details textarea,
+  .search-box input, .menu-country select {
+    border-color: var(--line);
+    background: #292c34;
+    color: var(--ink);
+  }
+  .application-fields input::placeholder, input::placeholder, textarea::placeholder { color: #aaa396; }
+  .orders-table th, .checkout-details { background: #292c34; color: var(--ink); }
+  .orders-table td, .quick-action, .cart-line + .cart-line { border-color: var(--line); }
+  .side-links button:hover, .category-chip:hover { background: #34343b; }
+  .footer { border-color: var(--line); }
+  .account-type-option.selected, .plan-card.highlighted { background: #382f28; }
+  .payment-safety-note, .contact-card { background: #292c34; }
+    .public-feedback-card { background: #292c34; }
+  .secondary-button { background: #292c34; color: var(--ink); }
+  .mobile-navigation { border-color: var(--line); }
+}
